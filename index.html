@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أثَر | Athar — هدية تبقى بعد اللحظة</title>
+  <meta name="description" content="أثَر للهدايا الفاخرة — هدايا منتقاة بعناية بتغليف فاخر وتخصيص يليق بمن تحب، متاحة أونلاين مع شحن لجميع المحافظات." />
+  <meta name="theme-color" content="#F7F4EE" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%231C1C1E'/%3E%3Crect x='8' y='8' width='20' height='20' transform='rotate(45 18 18)' fill='none' stroke='%23C8A96A' stroke-width='1.8'/%3E%3Ccircle cx='18' cy='18' r='2.5' fill='%23C8A96A'/%3E%3C/svg%3E" />
+
+  <!-- Refined Arabic Typography: Amiri (Display/Logo) & Cairo (Modern UI/Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 1. Minimal Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="أثَر | Athar — الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+            <rect x="6" y="6" width="24" height="24" transform="rotate(45 18 18)" stroke="#C8A96A" stroke-width="1.2"/>
+            <rect x="10.5" y="10.5" width="15" height="15" transform="rotate(45 18 18)" stroke="#1C1C1E" stroke-width="0.9" stroke-opacity="0.7"/>
+            <circle cx="18" cy="18" r="2.1" fill="#C8A96A"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-ar">أثَر</span>
+          <span class="brand-sep" aria-hidden="true"></span>
+          <span class="brand-en">Athar</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#top" class="nav-link">الرئيسية</a>
+        <a href="#catalog" class="nav-link">أعمالنا والأقسام</a>
+        <a href="#packages" class="nav-link">الباقات</a>
+        <a href="#how-to-order" class="nav-link">طريقة الطلب</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/201031513161?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AB%D9%8E%D8%B1%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D9%87%D8%AF%D9%8A%D8%A9."
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-primary header-cta"
+           aria-label="اطلب واتساب">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span>اطلب واتساب</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="قائمة الجوال">
+    <a href="#top" class="nav-link">الرئيسية</a>
+    <a href="#catalog" class="nav-link">أعمالنا والأقسام</a>
+    <a href="#packages" class="nav-link">الباقات</a>
+    <a href="#how-to-order" class="nav-link">طريقة الطلب</a>
+  </nav>
+
+  <main id="top">
+    <!-- 2. Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-kicker">هدايا منتقاة بتوقيع فاخر</p>
+          <h1 class="hero-title">
+            <span class="brand-accent">أثَر</span> — هدية تبقى بعد اللحظة
+          </h1>
+          <p class="hero-subtitle">
+            هدايا منتقاة بعناية بتغليف فاخر وتخصيص يليق بمن تحب، متاحة أونلاين مع شحن لجميع المحافظات.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">
+              <span>تصفح الهدايا</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5"/>
+                <path d="M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/201031513161?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AB%D9%8E%D8%B1%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%87%D8%AF%D9%8A%D8%A9%20%D9%85%D8%AE%D8%B5%D8%B5%D8%A9."
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span>تواصل واتساب</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <div class="hero-image-wrap">
+              <img src="assets/hero-box.jpg" alt="بوكس أثَر الفاخر باللون الفحمي المطفي وشريطة الشامبين الذهبية" />
+            </div>
+            <figcaption class="hero-caption">
+              <strong>تغليف أثَر الفحمي مع شريطة شامبين</strong>
+              <span class="gold-dot">ATHAR SIGNATURE</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Trust Strip -->
+    <section class="trust-strip" aria-label="مميزات أثَر">
+      <div class="container trust-grid">
+        <div class="trust-item reveal">
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 12 20 22 4 22 4 12"/>
+              <rect x="2" y="7" width="20" height="5"/>
+              <line x1="12" y1="22" x2="12" y2="7"/>
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+            </svg>
+          </div>
+          <div class="trust-text">
+            <h3>تغليف فاخر مخصص بالاسم</h3>
+            <p>كروت إهداء قطنية وختم شمع ذهبي</p>
+          </div>
+        </div>
+
+        <div class="trust-item reveal">
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l2.4 7.4H22l-6 4.4 2.3 7.2L12 16.6 5.7 21 8 13.8 2 9.4h7.6L12 2z"/>
+            </svg>
+          </div>
+          <div class="trust-text">
+            <h3>تنفيذ وتجهيز دقيق</h3>
+            <p>عناية بكل تفصيلة قبل إغلاق البوكس</p>
+          </div>
+        </div>
+
+        <div class="trust-item reveal">
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"/>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <div class="trust-text">
+            <h3>شحن سريع وآمن لجميع المحافظات</h3>
+            <p>تغليف يحفظ الهدية حتى باب البيت</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Categories & Product Gallery ("الأقسام والهدايا") -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">معرض أثَر</span>
+          <h2 class="section-title">الأقسام والهدايا</h2>
+          <p class="section-subtitle">اختر القسم المناسب وتصفح أحدث التنسيقات، ثم اطلب هديتك مباشرة عبر واتساب بخطوة واحدة.</p>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="filter-bar" id="filterBar" role="tablist" aria-label="تصفية الأقسام">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Featured Packages ("باقات مختارة") -->
+    <section class="packages-section" id="packages">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">تشكيلات جاهزة</span>
+          <h2 class="section-title">باقات مختارة</h2>
+          <p class="section-subtitle">ثلاث باقات متوازنة صُممت لتلائم مختلف المناسبات بذوق هادئ وفخامة واضحة.</p>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="packages-grid" id="packagesGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Simple 3-Step Order Flow ("كيف تطلب؟") -->
+    <section class="steps-section" id="how-to-order">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">بساطة الطلب</span>
+          <h2 class="section-title">كيف تطلب؟</h2>
+          <p class="section-subtitle">رحلة هادئة من الاختيار حتى وصول الهدية مغلفة إلى باب من تحب.</p>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-num">01</div>
+            <div class="step-divider"></div>
+            <h3>اختر الهدية أو الباقة المناسبة</h3>
+            <p>تصفح الأعمال أو الباقات الجاهزة واختر ما يعبر عن ذوقك والمناسبة.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-num">02</div>
+            <div class="step-divider"></div>
+            <h3>شاركنا تفاصيل الكارت والتغليف عبر واتساب</h3>
+            <p>أرسل لنا اسم المهدى إليه، رسالة الكارت، والعنوان بضغطة زر واحدة.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-num">03</div>
+            <div class="step-divider"></div>
+            <h3>نجهز هديتك ونوصلها مغلفة لباب البيت</h3>
+            <p>ننسق الهدية بعناية ونشحنها في تغليف آمن حتى تصل في أبهى صورة.</p>
+          </article>
+        </div>
+
+        <div class="steps-cta reveal">
+          <a href="https://wa.me/201031513161?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AB%D9%8E%D8%B1%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%87%D8%AF%D9%8A%D8%A9."
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>ابدأ طلبك الآن عبر واتساب</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Minimal Charcoal Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+                <rect x="6" y="6" width="24" height="24" transform="rotate(45 18 18)" stroke="#C8A96A" stroke-width="1.2"/>
+                <rect x="10.5" y="10.5" width="15" height="15" transform="rotate(45 18 18)" stroke="#F7F4EE" stroke-width="0.8" stroke-opacity="0.65"/>
+                <circle cx="18" cy="18" r="2.1" fill="#C8A96A"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-ar">أثَر</span>
+              <span class="brand-sep" aria-hidden="true"></span>
+              <span class="brand-en">Athar</span>
+            </span>
+          </div>
+          <p class="footer-tagline">
+            هدية تبقى بعد اللحظة — ننتقي التفاصيل بعناية ونغلفها بشغف لتترك أثراً جميلاً في كل مناسبة.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">التواصل المباشر</h3>
+          <a href="https://wa.me/201031513161" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>01031513161</span>
+          </a>
+          <p class="footer-note">متاحون للطلب والاستفسارات يومياً عبر واتساب أو اتصال مباشر.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">تابعنا</h3>
+          <div class="social-links">
+            <a href="#instagram" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#tiktok" class="social-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+              </svg>
+            </a>
+            <a href="#facebook" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 أثَر للهدايا — جميع الحقوق محفوظة</p>
+        <button type="button" class="admin-trigger-btn" id="openAdminBtn" aria-label="فتح لوحة إدارة المنتجات">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          <span>إدارة المنتجات</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (Bottom-Left) -->
+  <a href="https://wa.me/201031513161?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AB%D9%8E%D8%B1%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8."
+     target="_blank" rel="noopener noreferrer"
+     class="floating-whatsapp"
+     aria-label="تواصل عبر واتساب 01031513161">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+  </a>
+
+  <!-- Product Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="إغلاق المعاينة">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <div class="lightbox-media">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-info">
+        <span class="lightbox-cat" id="lightboxCat"></span>
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <div class="lightbox-price" id="lightboxPrice"></div>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+        <a id="lightboxOrderBtn" href="https://wa.me/201031513161" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span>اطلب هذه الهدية عبر واتساب</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Management Modal ("إدارة المنتجات") -->
+  <div class="admin-overlay" id="adminOverlay" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="admin-modal">
+      <div class="admin-header">
+        <div class="admin-header-title">
+          <h2 id="adminModalTitle">إدارة الكتالوج — أثَر</h2>
+          <span class="admin-header-badge">وضع المدير</span>
+        </div>
+        <button type="button" class="admin-close" id="adminClose" aria-label="إغلاق لوحة الإدارة">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Optional PIN Protection Gate -->
+      <div class="admin-pin-gate" id="adminPinGate">
+        <div class="admin-pin-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+        </div>
+        <h3>دخول لوحة الإدارة</h3>
+        <p>أدخل رمز الدخول لإضافة أو تعديل الأقسام والهدايا وحفظ الصور على جهازك.</p>
+        <form id="adminPinForm">
+          <div class="form-group">
+            <label for="adminPinInput" class="sr-only">رمز الدخول</label>
+            <input type="password" id="adminPinInput" class="form-input" placeholder="أدخل رمز الدخول" style="text-align:center; letter-spacing:0.25em; font-weight:700;" autocomplete="off" />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">دخول اللوحة</button>
+          <div class="pin-error" id="pinError" role="alert"></div>
+        </form>
+        <span class="pin-hint">الرمز الافتراضي للتجربة: 1234 (يمكن تغييره أو تعطيله من الإعدادات)</span>
+      </div>
+
+      <!-- Admin Workspace -->
+      <div id="adminWorkspace" style="display:none;">
+        <div class="admin-tabs" role="tablist">
+          <button type="button" class="admin-tab active" data-tab="tabProducts" role="tab">المنتجات والهدايا</button>
+          <button type="button" class="admin-tab" data-tab="tabCategories" role="tab">إدارة الأقسام</button>
+          <button type="button" class="admin-tab" data-tab="tabSettings" role="tab">النسخ الاحتياطي والإعدادات</button>
+        </div>
+
+        <div class="admin-body">
+          <!-- Tab 1: Products -->
+          <div class="admin-panel-view active" id="tabProducts">
+            <div class="admin-split">
+              <form class="admin-card" id="productForm">
+                <div class="admin-card-title">
+                  <span id="productFormTitle">إضافة هدية جديدة</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">صورة الهدية (من الهاتف أو الكمبيوتر)</label>
+                  <div class="upload-zone" id="uploadZone">
+                    <input type="file" id="prodImageInput" accept="image/*" />
+                    <img id="uploadPreview" class="upload-preview" alt="معاينة الصورة" />
+                    <div class="upload-placeholder" id="uploadPlaceholder">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <polyline points="21 15 16 10 5 21"/>
+                      </svg>
+                      <span>اضغط لاختيار صورة أو اسحبها هنا</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="prodTitle" class="form-label">اسم الهدية</label>
+                  <input type="text" id="prodTitle" class="form-input" placeholder="مثال: بوكس ساعة نسائية فاخرة" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="prodCategory" class="form-label">القسم</label>
+                  <select id="prodCategory" class="form-select"></select>
+                </div>
+
+                <div class="form-group">
+                  <label for="prodPrice" class="form-label">السعر</label>
+                  <input type="text" id="prodPrice" class="form-input" placeholder="مثال: 1,450 ج.م" />
+                  <label class="form-checkbox-row">
+                    <input type="checkbox" id="prodContactPrice" />
+                    <span>عرض "تواصل للسعر" بدلاً من رقم</span>
+                  </label>
+                </div>
+
+                <div class="form-group">
+                  <label for="prodDesc" class="form-label">وصف ومكونات الهدية</label>
+                  <textarea id="prodDesc" class="form-textarea" placeholder="اكتب وصفاً موجزاً لمكونات الهدية وتفاصيل التغليف..."></textarea>
+                </div>
+
+                <label class="form-checkbox-row">
+                  <input type="checkbox" id="prodFeatured" />
+                  <span>تمييز الهدية بشارة "مختار"</span>
+                </label>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary" id="prodSubmitBtn">حفظ الهدية</button>
+                  <button type="button" class="btn btn-outline" id="prodCancelBtn" style="display:none;">إلغاء</button>
+                </div>
+              </form>
+
+              <div class="admin-card">
+                <div class="admin-card-title">
+                  <span>الهدايا الحالية</span>
+                  <span class="storage-badge" id="adminProductsCount">0 منتج</span>
+                </div>
+                <div class="admin-list" id="adminProductsList"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Categories -->
+          <div class="admin-panel-view" id="tabCategories">
+            <div class="admin-split">
+              <form class="admin-card" id="categoryForm">
+                <div class="admin-card-title">
+                  <span id="catFormTitle">إضافة قسم جديد</span>
+                </div>
+                <div class="form-group">
+                  <label for="catName" class="form-label">اسم القسم</label>
+                  <input type="text" id="catName" class="form-input" placeholder="مثال: بوكسات نسائية" required />
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary" id="catSubmitBtn">إضافة القسم</button>
+                  <button type="button" class="btn btn-outline" id="catCancelBtn" style="display:none;">إلغاء</button>
+                </div>
+              </form>
+
+              <div class="admin-card">
+                <div class="admin-card-title">
+                  <span>الأقسام الحالية</span>
+                </div>
+                <div class="admin-list" id="adminCategoriesList"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Settings & Backup -->
+          <div class="admin-panel-view" id="tabSettings">
+            <div class="settings-grid">
+              <form class="admin-card" id="settingsPinForm">
+                <div class="admin-card-title">
+                  <span>حماية لوحة الإدارة</span>
+                </div>
+                <label class="form-checkbox-row" style="margin-bottom:16px;">
+                  <input type="checkbox" id="settingPinEnabled" checked />
+                  <span>تفعيل رمز الدخول عند فتح اللوحة</span>
+                </label>
+                <div class="form-group">
+                  <label for="settingNewPin" class="form-label">تغيير رمز الدخول (اتركه فارغاً للإبقاء على الحالي)</label>
+                  <input type="password" id="settingNewPin" class="form-input" placeholder="رمز جديد..." autocomplete="new-password" />
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm">حفظ الإعدادات</button>
+              </form>
+
+              <div class="admin-card">
+                <div class="admin-card-title">
+                  <span>التخزين والنسخ الاحتياطي</span>
+                  <span class="storage-badge" id="storageModeLabel">IndexedDB</span>
+                </div>
+                <p style="font-size:0.86rem; color:var(--ink-muted); margin-bottom:16px;">
+                  تُحفظ جميع الصور والمنتجات محلياً على هذا الجهاز عبر متصفحك، مع بنية منظمة جاهزة للربط المستقبلي بقاعدة بيانات سحابية.
+                </p>
+                <div style="display:flex; flex-direction:column; gap:10px;">
+                  <button type="button" class="btn btn-outline btn-sm" id="exportBackupBtn">تصدير نسخة احتياطية (JSON)</button>
+                  <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+                    <span>استيراد نسخة احتياطية</span>
+                    <input type="file" id="importBackupInput" accept="application/json" style="display:none;" />
+                  </label>
+                  <button type="button" class="btn btn-outline btn-sm" id="resetCatalogBtn" style="color:var(--danger); border-color:rgba(155,59,59,0.3);">استعادة المنتجات التجريبية</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="store.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
